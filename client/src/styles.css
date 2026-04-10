@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* keep base resets etc., but not @apply for custom theme colors */
+body {
+  background: radial-gradient(circle at 20% 20%, #0a0f1c 0%, #020617 80%);
+  color: rgb(226 232 240); /* text-slate-100 */
+  font-family: "Orbitron", "Rajdhani", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
